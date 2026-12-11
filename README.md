@@ -18,6 +18,9 @@ what learners can actually recall.
 - PostgreSQL database connection
 - Environment-based configuration via `.env`
 - Health check endpoint at `/health/`
+- Home page and course catalog placeholder
+- Shared base template with navigation
+- Custom 404 and 500 error pages
 
 ## Planned features
 
