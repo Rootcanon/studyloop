@@ -21,14 +21,17 @@ what learners can actually recall.
 - Home page and course catalog placeholder
 - Shared base template with navigation
 - Custom 404 and 500 error pages
+- `Course`, `Lesson`, `Enrollment`, `Quiz`, `Question`, `ReviewItem`, and `Streak` models
+- Admin registration for all data models
+- 16 model tests, all passing
 
 ## Planned features
 
-- Course catalog with search and filters
+- Course catalog UI with search and filters (models exist, views pending)
 - Roadmap-style course pages
-- Text lessons and multiple-choice quizzes
-- Spaced-repetition review queue
-- Student dashboard with streaks and weekly goals
+- Text lesson and quiz views (models exist, templates pending)
+- Spaced-repetition review queue UI (ReviewItem model exists, view pending)
+- Student dashboard with streaks (Streak model exists, UI pending)
 - Email reminders via Celery
 - Instructor analytics
 - Certificates with public verification
@@ -85,8 +88,8 @@ Expected response:
 ## Project structure
 
 - `config/` — project settings and root URLs
-- `accounts/` — custom user and profiles
-- `core/` — shared health checks, middleware, and mixins
+- `accounts/` — custom user model
+- `core/` — views, URLs, templates, and data models (Course, Lesson, Enrollment, Quiz, Question, ReviewItem, Streak)
 - `docs/decisions/` — architecture decision records
 
 ## Documentation
